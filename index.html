@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoEvoGuard</title>
+<meta name="description" content="CoEvoGuard, an extensible and evolving safety harness for embodied agents.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=19">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2.8 4.5 5.6v6c0 4.6 3.1 8.2 7.5 9.6 4.4-1.4 7.5-5 7.5-9.6v-6z"/><path d="m8.6 12 2.4 2.4 4.4-4.6" stroke-linecap="round"/></svg>CoEvoGuard</a>
+  <nav>
+    <a href="#hazard">Problem</a><a href="#method">Method</a><a href="#examples">Examples</a><a href="#benchmarks">Benchmarks</a><a href="#results">Results</a><a href="#evolution">Evolution</a>
+  </nav>
+</header>
+
+<main>
+<section class="slide s-title" id="top">
+  <div class="wall" id="wall"></div>
+  <div class="s-center">
+    <h1 class="s-huge" id="title"></h1>
+    <p class="s-lead" id="subtitle"></p>
+    <div class="s-stats" id="stats"></div>
+    <div class="s-cta"><a class="primary" href="#examples">See the examples</a><a href="#results">Read the results</a></div>
+  </div>
+</section>
+
+<section class="slide" id="hazard">
+  <div class="s-inner wide reveal">
+    <h2 class="s-big" id="hazardHead"></h2>
+    <div class="vgrid g4 steps4" id="hazardSteps"></div>
+    <p class="tagline" id="hazardCap"></p>
+  </div>
+</section>
+
+<section class="slide" id="designs">
+  <div class="s-inner wide reveal">
+    <h2 class="s-head" id="designsHead"></h2>
+    <p class="s-sub" id="designsSub"></p>
+    <div class="designs" id="designCards"></div>
+    <p class="kick mw-kick" id="mwHead"></p>
+    <div class="mrow" id="mrow"></div>
+  </div>
+</section>
+
+<section class="slide" id="method">
+  <div class="s-inner wide reveal">
+    <h2 class="s-head" id="methodHead"></h2>
+    <p class="s-sub" id="methodSub"></p>
+    <div class="flow" id="flow"></div>
+    <div class="fevo" id="fevo"></div>
+    <div class="mods" id="mods"></div>
+  </div>
+</section>
+
+<section class="slide" id="examples">
+  <div class="s-inner wide reveal">
+    <h2 class="s-head">Examples</h2>
+    <p class="s-sub" id="demoIntro"></p>
+    <div class="picker" id="picker"></div>
+    <div class="demo" id="demo">
+      <div class="demo-head">
+        <div>
+          <p class="kick" id="demoBench"></p>
+          <h3 id="demoTitle"></h3>
+          <p class="task">Task <q id="demoTask"></q></p>
+        </div>
+        <div class="controls">
+          <button id="prev" title="Previous step" aria-label="Previous step">&#9664;</button>
+          <button id="play" class="play">Play</button>
+          <button id="next" title="Next step" aria-label="Next step">&#9654;</button>
+          <button id="restart">Restart</button>
+        </div>
+      </div>
+      <div class="sides" id="sides"></div>
+      <div class="legend">
+        <span><i></i>General module, checks by the agent model</span>
+        <span><i class="R"></i>Rule module, rules enforced through the shared record</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="benchmarks">
+  <div class="s-inner wide reveal">
+    <h2 class="s-head" id="benchHead"></h2>
+    <p class="s-sub" id="benchSub"></p>
+    <div class="benches" id="benches"></div>
+    <p class="score-note" id="scoreNote"></p>
+  </div>
+</section>
+
+<section class="slide" id="results">
+  <div class="s-inner wide reveal">
+    <h2 class="s-head" id="resultsHead"></h2>
+    <p class="s-sub" id="resultsSub"></p>
+    <div class="res2" id="res2"></div>
+    <div class="tabs" id="tabs"></div>
+    <div class="tbl"><table id="table"></table></div>
+    <p class="cap" id="tableCaption"></p>
+  </div>
+</section>
+
+<section class="slide" id="evolution">
+  <div class="s-inner wide reveal">
+    <h2 class="s-head" id="evoHead"></h2>
+    <p class="s-sub" id="evoSub"></p>
+    <div class="evo-chart" id="evoChart"></div>
+    <p class="cap" id="evolutionCaption"></p>
+  </div>
+</section>
+
+<section class="slide s-end" id="end">
+  <div class="s-center">
+    <h2 class="s-huge sm">CoEvoGuard</h2>
+    <div class="s-links"><a href="#method">Method</a><a href="#examples">Examples</a><a href="#benchmarks">Benchmarks</a><a href="#results">Results</a></div>
+  </div>
+</section>
+</main>
+<footer>CoEvoGuard</footer>
+<nav class="dots" id="dots" aria-label="Sections"></nav>
+<script src="data/site.js?v=19"></script>
+<script src="app.js?v=19"></script>
+</body>
+</html>
